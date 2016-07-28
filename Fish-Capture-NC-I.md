@@ -1,6 +1,6 @@
-Fish Capure NC I Program Information
+Fish Capture NC I Program Information
 ---------
-**Title:** Fish Capure
+**Title:** Fish Capture
 
 **Code:** AFFFSC105
 
