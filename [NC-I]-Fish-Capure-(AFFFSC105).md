@@ -10,6 +10,8 @@ Fish Capure NC I Program Information
 
 Competency Based Curriculum (CBC)
 ---------
+##### Basic Competencies
+ - [ ] ZZZZZ
 
 ##### Common Competencies
  - [ ] XXXX
